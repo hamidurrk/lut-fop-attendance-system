@@ -9,19 +9,19 @@ const actions = [
     cta: "Create Student QR",
     accent: "from-emerald-100 to-white border-emerald-200",
   },
-  {
-    title: "Teacher Console",
-    description:
-      "Review attendance history, launch new sessions, and scan QR codes securely in one place.",
-    href: "/teacher/login",
-    cta: "Enter Teacher Portal",
-    accent: "from-sky-100 to-white border-sky-200",
-  },
+  // {
+  //   title: "Teacher Console",
+  //   description:
+  //     "Review attendance history, launch new sessions, and scan QR codes securely in one place.",
+  //   href: "/teacher/login",
+  //   cta: "Enter Teacher Portal",
+  //   accent: "from-sky-100 to-white border-sky-200",
+  // },
 ];
 
 export default function Home() {
   return (
-    <div className="relative isolate overflow-hidden px-6 pb-24 pt-16 sm:pt-24 lg:px-12">
+    <div className="relative isolate overflow-hidden px-6 pb-16 pt-16 sm:pt-24 lg:px-12">
       <div className="mx-auto flex max-w-5xl flex-col items-center gap-16 text-center">
         <span className="rounded-full border border-slate-200 bg-white px-4 py-1 text-xs font-medium uppercase tracking-[0.3em] text-slate-600 shadow-sm">
           LUT · Fundamentals of Programming
@@ -33,12 +33,12 @@ export default function Home() {
           Attendance system designed for LUT Fundamentals of Programming course students and teaching staff.
         </p>
 
-        <div className="grid w-full gap-6 sm:grid-cols-2">
+        <div className="flex w-full flex-col items-center gap-6">
           {actions.map((action) => (
             <Link
               key={action.href}
               href={action.href}
-              className={`group relative flex flex-col gap-4 rounded-3xl border bg-gradient-to-br ${action.accent} p-8 text-left shadow-[0_25px_60px_-35px_rgba(148,163,184,0.55)] transition hover:-translate-y-1 hover:shadow-[0_30px_70px_-40px_rgba(148,163,184,0.6)]`}
+              className={`group relative flex w-full max-w-md flex-col gap-4 rounded-3xl border bg-gradient-to-br ${action.accent} p-8 text-left shadow-[0_25px_60px_-35px_rgba(148,163,184,0.55)] transition hover:-translate-y-1 hover:shadow-[0_30px_70px_-40px_rgba(148,163,184,0.6)]`}
             >
               <div className="flex items-center justify-between">
                 <span className="text-sm font-semibold uppercase tracking-wide text-slate-700">
