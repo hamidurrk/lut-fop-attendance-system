@@ -17,7 +17,7 @@
     "googleapis": "^144.0.0",
     "html5-qrcode": "^2.3.8",
     "jsonwebtoken": "^9.0.2",
-    "next": "15.5.4",
+    "next": "15.5.9",
     "pdf-lib": "^1.17.1",
     "qrcode": "^1.5.4",
     "react": "19.1.0",
